@@ -13,7 +13,7 @@
 # limitations under the License.
 
 
-FROM ruby:3.2.2
+FROM ruby:3.4.6
 
 # Copy local code to the container image.
 ENV APP_HOME /app
